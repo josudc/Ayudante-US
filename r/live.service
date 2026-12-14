@@ -1,5 +1,5 @@
 [Unit]
-Description=Receptor en directo del ayudante (Unreal Skipper)
+Description=Receptor en directo
 After=network.target
 
 [Service]
