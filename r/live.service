@@ -1,0 +1,13 @@
+[Unit]
+Description=Receptor en directo del ayudante (Unreal Skipper)
+After=network.target
+
+[Service]
+EnvironmentFile=/etc/usk-live.env
+ExecStart=/usr/bin/python3 /opt/usk-live/live.py
+Restart=always
+User=www-data
+StateDirectory=usk-live
+
+[Install]
+WantedBy=multi-user.target
